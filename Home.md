@@ -28,8 +28,8 @@ _This conversation has a cost of $10_
 
 
 **Changing the priority of the conversation**
-a '#' symbol before either 'Low' 'Normal' or 'High' will change the priority of the conversation
+a '^' symbol before either 'Low' 'Normal' or 'High' will change the priority of the conversation
 
-_this conversation is #High priority_
+_this conversation is ^High priority_
 
 
