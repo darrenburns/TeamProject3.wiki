@@ -18,6 +18,8 @@ A '%' symbol before the type of tag adds that tag to the conversation.  The tag 
 
 _this is a %bug_
 
+It is important to note that the formatting must be clean, i.e. it must be '%feature ' with a space at the end, there cannot be a full stop or other formatting.
+
 
 ##Planned
 **Adding a cost to a conversation**
