@@ -21,12 +21,15 @@ _this is a %bug_
 It is important to note that the formatting must be clean, i.e. it must be '%feature ' with a space at the end, there cannot be a full stop or other formatting.
 
 
-##Planned
 **Adding a cost to a conversation**
 A '$' symbol before a number adds that number as the conversations cost
 
 _This conversation has a cost of $10_
 
+A known bug is the need to refresh the page before the cost will update
+
+
+##Planned
 
 
 **Changing the priority of the conversation**
