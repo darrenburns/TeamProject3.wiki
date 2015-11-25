@@ -29,12 +29,10 @@ _This conversation has a cost of $10_
 A known bug is the need to refresh the page before the cost will update
 
 
-##Planned
-
 
 **Changing the priority of the conversation**
 a '^' symbol before either 'Low' 'Normal' or 'High' will change the priority of the conversation
 
 _this conversation is ^High priority_
 
-
+The same bug exists in this as in cost, whereby page must be refreshed
